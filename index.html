@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gokulraj | Freelance Web Developer & SEO Expert</title>
+    <meta name="description" content="Gokulraj is a freelance web developer and SEO beginner helping small businesses build clean, responsive, and SEO-friendly websites.">
+    <link rel="icon" href="/favicon.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Plus+Jakarta+Sans:wght@700;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --premium-ease: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #000;
+        color: #fff;
+        /* Background optimized for SEO and Speed with WebP format */
+        background-image: 
+          linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)),
+          url('https://images.pexels.com/photos/986772/pexels-photo-986772.jpeg?auto=compress&cs=tinysrgb&w=1920&q=75&fm=webp');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        overflow-x: hidden;
+      }
+
+      /* Hide vertical scrollbar on mobile only */
+      @media (max-width: 768px) {
+        ::-webkit-scrollbar { display: none; }
+        html { -ms-overflow-style: none; scrollbar-width: none; }
+      }
+      
+      /* Lenis Smooth Scroll CSS */
+      html.lenis, html.lenis body { height: auto; }
+      .lenis.lenis-smooth { scroll-behavior: auto !important; }
+      .lenis.lenis-stopped { overflow: hidden; }
+
+      /* GPU Accelerated Cinematic Transitions */
+      .scene-section {
+        transition: transform 1.2s var(--premium-ease), opacity 1.2s var(--premium-ease), filter 1.2s var(--premium-ease);
+        will-change: transform, opacity;
+        backface-visibility: hidden;
+      }
+
+      .scene-hidden { opacity: 0; transform: translateY(40px); pointer-events: none; }
+      .scene-visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+
+      h1, h2, h3, h4, h5, h6 { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .font-poppins { font-family: 'Poppins', sans-serif; }
+      
+      .glass {
+        background: rgba(255, 255, 255, 0.02);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      
+      @keyframes rotate-beam {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      @keyframes number-pop {
+        0% { opacity: 0; transform: scale(0.5); filter: blur(10px); }
+        50% { opacity: 1; transform: scale(1.1); filter: blur(0); }
+        100% { opacity: 0; transform: scale(1.4); filter: blur(5px); }
+      }
+
+      @keyframes rocket-launch-path {
+        0% { transform: translateY(0); }
+        15% { transform: translateY(20px); } /* Ignition dip */
+        100% { transform: translateY(-120vh) scale(0.8); }
+      }
+
+      .animate-number-pop { animation: number-pop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+      .animate-rocket-launch { animation: rocket-launch-path 1.5s cubic-bezier(0.64, 0, 0.78, 0) forwards; }
+
+      .border-beam-container {
+        position: relative;
+        z-index: 1;
+        padding: 1px;
+        background: rgba(255, 255, 255, 0.03);
+        overflow: hidden;
+        border-radius: 12px;
+        display: inline-block;
+      }
+
+      .border-beam-container::before {
+        content: "";
+        position: absolute;
+        inset: -150%;
+        background: conic-gradient(from 0deg, transparent 0deg, transparent 150deg, #fff 180deg, #f472b6 210deg, transparent 240deg);
+        animation: rotate-beam 4s linear infinite;
+        z-index: -1;
+        will-change: transform;
+      }
+
+      .border-beam-container::after {
+        content: "";
+        position: absolute;
+        inset: 1px;
+        background: #000;
+        border-radius: 11px;
+        z-index: -1;
+      }
+
+      ::selection { background: rgba(236, 72, 153, 0.4); color: #fff; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+    "lenis": "https://esm.sh/lenis@^1.3.17"
+  }
+}
+</script>
+</head>
+  <body class="bg-black text-slate-100">
+    <div id="root"></div>
+  </body>
+</html>
